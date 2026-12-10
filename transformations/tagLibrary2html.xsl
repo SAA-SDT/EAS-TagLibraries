@@ -37,7 +37,7 @@
         <xsl:variable name="EAC-CPF-TL" select="if (matches(tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:title[1], 'Context', 'i')) then true() else false()"/>
         <xsl:variable name="EAF-TL" select="if (matches(tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:title[1], 'Function', 'i')) then true() else false()"/>
         <xsl:param name="EAC-CPF-html-title" select="'Encoded Archival Context—Corporate Bodies, Persons, and Families (EAC-CPF) Tag Library'"/>
-        <xsl:param name="EAD-html-title" select="'Encoded Archival Description Tag Library - Version EAD3 (EAD Official Site, Library of Congress)'"/>
+        <xsl:param name="EAD-html-title" select="'Encoded Archival Description Tag Library'"/>
         <xsl:param name="EAF-html-title" select="'Encoded Archival Functions (EAF) Tag Library'"/>
 
         <!-- Headingtranslations in an own xml-file using the currentLanguage to fetch them -->
