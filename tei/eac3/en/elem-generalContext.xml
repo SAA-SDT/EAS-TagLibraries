@@ -53,7 +53,7 @@
          political, and/or historical context in which the CPF entity being described existed. The
          general context provides wide latitude to record contextual information not specifically
          accommodated by other elements contained in <gi>description</gi>.</p>
-      <p>The optional <gi>formattingExtention</gi> element may be used to accommodate greater complexity in
+      <p>The optional <gi>formattingExtension</gi> element may be used to accommodate greater complexity in
          expressing or representing the general context being described. A simpler discursive expression of the
          general context may be encoded as one or more <gi>p</gi> elements.</p>
    </div>
