@@ -211,21 +211,21 @@
             </fo:page-sequence>
 
             <fo:page-sequence master-reference="frames" force-page-count="end-on-even">
-                <!--fo:static-content flow-name="taglibrary-region-before-even">
+                <fo:static-content flow-name="taglibrary-region-before-even">
                     <fo:block font-size="10pt" text-align="start">
                         <fo:retrieve-marker retrieve-class-name="taglibrary-head"/>
                     </fo:block>
-                </fo:static-content-->
+                </fo:static-content>
                 <fo:static-content flow-name="taglibrary-region-after-even">
                     <fo:block font-size="10pt" text-align="start">
                         <fo:page-number/>
                     </fo:block>
                 </fo:static-content>
-                <!--fo:static-content flow-name="taglibrary-region-before-odd">
+                <fo:static-content flow-name="taglibrary-region-before-odd">
                     <fo:block font-size="10pt" text-align="end">
                         <fo:retrieve-marker retrieve-class-name="taglibrary-head"/>
                     </fo:block>
-                </fo:static-content-->
+                </fo:static-content>
                 <fo:static-content flow-name="taglibrary-region-after-odd">
                     <fo:block font-size="10pt" text-align="end">
                         <fo:page-number/>
@@ -1382,7 +1382,7 @@
         <xsl:variable name="text" select="."/>
         <xsl:choose>
             <xsl:when test="ancestor::div[@type='examples']">
-                <fo:basic-link internal-destination="{concat('example-', $text)}" color="blue">
+                <fo:basic-link fox:alt-text="{$text}" internal-destination="{concat('example-', $text)}" color="blue">
                     &lt;<xsl:value-of select="$text"/>&gt;
                 </fo:basic-link>
             </xsl:when>
@@ -1390,7 +1390,7 @@
                 &lt;<xsl:value-of select="$text"/>&gt;
             </xsl:when>
             <xsl:otherwise>
-                <fo:basic-link internal-destination="{concat('elem-', $text)}" color="blue">
+		    <fo:basic-link fox:alt-text="{$text}" internal-destination="{concat('elem-', $text)}" color="blue">
                     &lt;<xsl:value-of select="$text"/>&gt;
                 </fo:basic-link>
             </xsl:otherwise>
@@ -1401,7 +1401,7 @@
         <xsl:variable name="text" select="."/>
         <xsl:choose>
             <xsl:when test="ancestor::div[@type='examples']">
-                <fo:basic-link internal-destination="{concat('example-', $text)}" color="blue">
+                <fo:basic-link fox:alt-text="{$text}" internal-destination="{concat('example-', $text)}" color="blue">
                     @<xsl:value-of select="$text"/>
                 </fo:basic-link>
             </xsl:when>
@@ -1409,7 +1409,7 @@
                 @<xsl:value-of select="$text"/>
             </xsl:when>
             <xsl:otherwise>
-                <fo:basic-link internal-destination="{concat('attr-', $text)}" color="blue">
+		    <fo:basic-link fox:alt-text="{$text}" internal-destination="{concat('attr-', $text)}" color="blue">
                     @<xsl:value-of select="$text"/>
                 </fo:basic-link>
             </xsl:otherwise>

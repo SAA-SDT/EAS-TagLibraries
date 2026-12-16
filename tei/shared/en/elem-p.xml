@@ -56,7 +56,7 @@
     <div type="availability">
         <p>Within <gi>descriptiveNote</gi>: required, repeatable.</p>
         <p>Within all other parents: optional, repeatable.</p>
-        <p>In all parents except <gi>descriptiveNote</gi>, the encoder must choose between using one or more <gi>p</gi> elements that are defined within the current EAS schema, or using a <gi>formattingExtention</gi> element (to wrap XHTML content) for more complex formatting.</p>
+        <p>In all parents except <gi>descriptiveNote</gi>, the encoder must choose between using one or more <gi>p</gi> elements that are defined within the current EAS schema, or using a <gi>formattingExtension</gi> element (to wrap XHTML content) for more complex formatting.</p>
     </div>
     <div type="examples">
         <p type="ead">See <gi>archDesc</gi> and <gi>identificationData</gi> encoding</p>

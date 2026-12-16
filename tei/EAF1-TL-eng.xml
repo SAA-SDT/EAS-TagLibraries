@@ -421,8 +421,7 @@
 							attributes and elements can be used together. Many of the examples are taken
 							from real authory records; others have been specially constructed for the Tag
 							Library. The examples illustrate any required sequences of elements, as in the
-							case of children within <gi>control</gi>, or required attributes such as
-							<att>part</att> in <gi>nameEntry</gi>. In other cases, the examples simply
+							case of children within <gi>control</gi>. In other cases, the examples simply
 							show what is possible. Some examples have ellipses, either between or within
 							elements, indicating that other elements or text have been omitted. Some
 							elements have multiple examples: one may show very dense markup with numerous
@@ -705,7 +704,7 @@
 					
 				
 			<div type="exampleText" subtype="control">
-                    <egXML xml:lang="eng"><![CDATA[<control addressLineTypeEncoding="EASList" agentTypeEncoding="EASList" audienceEncoding="EASList" contactLineTypeEncoding="EASList" countryEncoding="iso3166-1-alpha-2" dateEncoding="iso8601" identityTypeEncoding="EASList" languageEncoding="iso639-2b" maintenanceStatus="revised" maintenanceEventTypeEncoding="EASList" maintenanceStatusEncoding="EASList" placeTypeEncoding="EASList" publicationStatus="published" publicationStatusEncoding="EASList" referredEntityTypeEncoding="EASList" relationTypeEncoding="EASList" repositoryEncoding="iso15511" scriptEncoding="iso15924" scriptOfElement="Latn" targetTypeEncoding="EASList" statusEncoding="EASList">
+                    <egXML xml:lang="eng"><![CDATA[<control addressLineTypeEncoding="EASList" agentTypeEncoding="EASList" audienceEncoding="EASList" contactLineTypeEncoding="EASList" countryEncoding="iso3166-1-alpha-2" dateEncoding="iso8601" identityTypeEncoding="EASList" languageEncoding="iso639-2b" maintenanceStatus="revised" maintenanceEventTypeEncoding="EASList" maintenanceStatusEncoding="EASList" publicationStatus="published" publicationStatusEncoding="EASList" referredEntityTypeEncoding="EASList" relationTypeEncoding="EASList" repositoryEncoding="iso15511" scriptEncoding="iso15924" scriptOfElement="Latn" targetTypeEncoding="EASList" statusEncoding="EASList">
 	<recordId>
 		21159483
 	</recordId>

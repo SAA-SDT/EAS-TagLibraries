@@ -81,7 +81,7 @@
                   </list>
                </div>
                <div type="seealso">
-                     <p>Use <gi>relation</gi> with <gi>targetEntity</gi> having the
+                     <p>Use <gi>relation</gi> with the
                            <att>targetType</att> "function" when describing the relationship between
                         the function and the CPF entity being described in more detail.</p>
                </div>

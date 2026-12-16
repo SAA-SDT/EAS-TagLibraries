@@ -71,7 +71,7 @@
                <a href="#d1e147">Tag Library Conventions</a>
             </div>
             <div class="toc1">
-               <a href="#d1e196">Elements</a>
+               <a href="#d1e192">Elements</a>
             </div>
             <div class="toc2">
                <table>
@@ -398,7 +398,7 @@
                </table>
             </div>
             <div class="toc1">
-               <a href="#d1e6058">Attributes</a>
+               <a href="#d1e6050">Attributes</a>
             </div>
             <div class="toc2">
                <table>
@@ -1076,8 +1076,7 @@
 							attributes and elements can be used together. Many of the examples are taken
 							from real authory records; others have been specially constructed for the Tag
 							Library. The examples illustrate any required sequences of elements, as in the
-							case of children within &lt;control&gt;, or required attributes such as
-							<a href="#attr-part">@part</a> in &lt;nameEntry&gt;. In other cases, the examples simply
+							case of children within &lt;control&gt;. In other cases, the examples simply
 							show what is possible. Some examples have ellipses, either between or within
 							elements, indicating that other elements or text have been omitted. Some
 							elements have multiple examples: one may show very dense markup with numerous
@@ -1089,7 +1088,7 @@
             </div>
          </div>
          <div>
-            <div class="section" id="d1e196">
+            <div class="section" id="d1e192">
                <div class="head03">Elements</div>
                <div class="element">
                   <div class="leftcol">
@@ -1592,7 +1591,7 @@
                   <div class="leftcol">Description and Usage: </div>
                   <div class="content">
                      <div class="p">The element is used to record any term and/or code from a function classification scheme. More than one classification may occur, record each one of these classifications is given in their own <a href="#elem-classification">&lt;classification&gt;</a>. </div>
-                     <div class="p">Record the classification scheme used in one <a href="#elem-conventionDeclararation">&lt;conventionDeclararation&gt;</a> and reference this convention declaration with the <a href="#attr-conventionDeclarationReference">@conventionDeclarationReference</a> attribute.</div>
+                     <div class="p">Record the classification scheme used in one <a href="#elem-conventionDeclaration">&lt;conventionDeclaration&gt;</a> and reference this convention declaration with the <a href="#attr-conventionDeclarationReference">@conventionDeclarationReference</a> attribute.</div>
                   </div>
                   <div class="leftcol">Attributes: </div>
                   <div class="content">
@@ -1986,12 +1985,6 @@
                               <a href="#attr-maintenanceStatusEncoding">maintenanceStatusEncoding</a>
                            </td>
                            <td>Optional (values limited to: EASList, otherMaintenanceStatusEncoding)</td>
-                        </tr>
-                        <tr>
-                           <td>
-                              <a href="#attr-placeTypeEncoding">placeTypeEncoding</a>
-                           </td>
-                           <td>Optional (values limited to: EASList, otherPlaceTypeEncoding)</td>
                         </tr>
                         <tr>
                            <td>
@@ -3085,7 +3078,7 @@
                   </div>
                   <div class="leftcol">Examples: </div>
                   <div class="content">
-                     <div class="p">See <a href="#example-control">&lt;control&gt;</a> and <a href="#example-description">&lt;description&gt;</a> encoding</div>
+                     <div class="p">See <a href="#example-control">&lt;control&gt;</a> encoding</div>
                   </div>
                </div>
                <div class="element">
@@ -3143,7 +3136,7 @@
                   <div class="leftcol">Availability: </div>
                   <div class="content">
                      <div class="p">Optional, not repeatable</div>
-                     <div class="p">In these narrative contexts, the encoder must choose between using a <a href="#elem-formattingExtention">&lt;formattingExtention&gt;</a> element (to wrap XHTML content), or using one or more <a href="#elem-p">&lt;p&gt;</a> elements that are defined within the current EAS schema.</div>
+                     <div class="p">In these narrative contexts, the encoder must choose between using a <a href="#elem-formattingExtension">&lt;formattingExtension&gt;</a> element (to wrap XHTML content), or using one or more <a href="#elem-p">&lt;p&gt;</a> elements that are defined within the current EAS schema.</div>
                   </div>
                </div>
                <div class="element">
@@ -3592,7 +3585,7 @@
                   <div class="content">
                      <div class="p">
                         <a href="#elem-functionDates">&lt;functionDates&gt;</a> is used to assign a specific <a href="#elem-date">&lt;date&gt;</a>, for example the creation or revision, of the function being described.</div>
-                     <div class="p">When a <a href="#elem-dateRange">&lt;dateRange&gt;</a> is used this gives information about the whole period the function has been in use. If an open <a href="#elem-endDate">&lt;endDate&gt;</a> is given the described function is seen as being on-going and in current use.</div>
+                     <div class="p">When a <a href="#elem-dateRange">&lt;dateRange&gt;</a> is used this gives information about the whole period the function has been in use. If an open <a href="#elem-toDate">&lt;toDate&gt;</a> is given the described function is seen as being on-going and in current use.</div>
                      <div class="p">A combination of <a href="#elem-date">&lt;date&gt;</a> and <a href="#elem-dateRange">&lt;dateRange&gt;</a> by using the <a href="#elem-dateSet">&lt;dateSet&gt;</a> to faciliate more dates needed for dates relating to the described function.</div>
                   </div>
                   <div class="leftcol">Attributes: </div>
@@ -4149,7 +4142,7 @@
                         <a href="#elem-identityId">&lt;identityId&gt;</a> may be used to record any identifier associated with the function entity
          being described in the EAS instance. Identifiers such as legal identifiers, typically
          assigned by an authoritative agency, may be recorded in this element. If multiple
-         identifiers are recorded, each should be in its own <a href="#elem-identityID">&lt;identityID&gt;</a>.</div>
+         identifiers are recorded, each should be in its own <a href="#elem-identityId">&lt;identityId&gt;</a>.</div>
                   </div>
                   <div class="leftcol">Attributes: </div>
                   <div class="content">
@@ -5840,7 +5833,7 @@
                   <div class="content">
                      <div class="p">Within <a href="#elem-descriptiveNote">&lt;descriptiveNote&gt;</a>: required, repeatable.</div>
                      <div class="p">Within all other parents: optional, repeatable.</div>
-                     <div class="p">In all parents except <a href="#elem-descriptiveNote">&lt;descriptiveNote&gt;</a>, the encoder must choose between using one or more <a href="#elem-p">&lt;p&gt;</a> elements that are defined within the current EAS schema, or using a <a href="#elem-formattingExtention">&lt;formattingExtention&gt;</a> element (to wrap XHTML content) for more complex formatting.</div>
+                     <div class="p">In all parents except <a href="#elem-descriptiveNote">&lt;descriptiveNote&gt;</a>, the encoder must choose between using one or more <a href="#elem-p">&lt;p&gt;</a> elements that are defined within the current EAS schema, or using a <a href="#elem-formattingExtension">&lt;formattingExtension&gt;</a> element (to wrap XHTML content) for more complex formatting.</div>
                   </div>
                   <div class="leftcol">Examples: </div>
                   <div class="content">
@@ -7750,7 +7743,7 @@
                   </div>
                </div>  <a class="tocReturn" href="#toc">[toc]</a>
             </div>
-            <div class="section" id="d1e6058">
+            <div class="section" id="d1e6050">
                <div class="head03">Attributes</div>
                <div class="attribute">
                   <div class="leftcol">
@@ -7814,7 +7807,7 @@
                   </div>
                   <div class="leftcol">Description and Usage: </div>
                   <div class="content">
-                     <div class="p">Available as global attribute for all elements. The attribute can be set to "external" in e.g. <a href="#elem-cpfDescription">&lt;cpfDescription&gt;</a> in EAC-CPF, <a href="#elem-archDesc">&lt;archDesc&gt;</a> in EAD, or <a href="#elem-functionsDescription">&lt;functionsDescription&gt;</a> in EAF to allow access to all the information about the entity, materials, or functions being described, but specific elements within these sections can also be set to "internal" to reserve that information for repository access only. This feature is intended to assist application software in restricting access to particular information by explicitly identifying data that is potentially sensitive or may otherwise have a limited audience. Special software capability may be needed, however, to prevent the display or export of an element marked "internal" when a whole EAS instance is displayed in a networked environment.</div>
+                     <div class="p">Available as global attribute for all elements. The attribute can be set to "external" in e.g. &lt;cpfDescription&gt; in EAC-CPF, &lt;archDesc&gt; in EAD, or <a href="#elem-functionsDescription">&lt;functionsDescription&gt;</a> in EAF to allow access to all the information about the entity, materials, or functions being described, but specific elements within these sections can also be set to "internal" to reserve that information for repository access only. This feature is intended to assist application software in restricting access to particular information by explicitly identifying data that is potentially sensitive or may otherwise have a limited audience. Special software capability may be needed, however, to prevent the display or export of an element marked "internal" when a whole EAS instance is displayed in a networked environment.</div>
                      <div class="p">Use the attribute <a href="#attr-audienceEncoding">@audienceEncoding</a> in <a href="#elem-control">&lt;control&gt;</a> to identify the list of terms to be used as values of <a href="#attr-audience">@audience</a>.</div>
                   </div>
                   <div class="leftcol">Data Type: </div>
@@ -8685,7 +8678,7 @@
                   </div>
                   <div class="leftcol">Examples: </div>
                   <div class="content">
-                     <div class="p">See <a href="#example-relation">&lt;relation&gt;</a> encoding</div>
+                     <div class="p">See <a href="#example-relations">&lt;relations&gt;</a> encoding</div>
                   </div>
                </div>
                <div class="spacer"> </div>
@@ -8735,7 +8728,7 @@
                   </div>
                   <div class="leftcol">Examples: </div>
                   <div class="content">
-                     <div class="p">See <a href="#example-eaf">&lt;eaf&gt;</a> and <a href="#example-relation">&lt;relation&gt;</a> encoding</div>
+                     <div class="p">See <a href="#example-eaf">&lt;eaf&gt;</a> and <a href="#example-relations">&lt;relations&gt;</a> encoding</div>
                   </div>
                </div>
                <div class="spacer"> </div>
@@ -9185,7 +9178,7 @@
             </div>
          </div>
          <div>
-            <div class="section" id="d1e8329">
+            <div class="section" id="d1e8321">
                <div class="head03">Appendix   </div>
                <div class="head03" id="appendix-Examples">Examples  <a class="tocReturn" href="#toc">[toc]</a>
                </div>
